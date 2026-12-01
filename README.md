@@ -1,16 +1,25 @@
-## Hi there 👋
+## Yassine Lemrani
 
-<!--
-**ylm-py/ylm-py** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer, mostly backend. I like building APIs and the logic behind them, and I'm comfortable on the frontend with React and Vue.
 
-Here are some ideas to get you started:
+Portfolio: [yassine.page](https://yassine.page)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+**Languages:** PHP, JavaScript, TypeScript, Java, Python, SQL
+
+**Backend:** Symfony, API Platform, Node.js, Express.js, Spring Boot, Flask
+
+**Frontend:** React, Next.js, Vue.js, Angular, Redux, HTML, CSS, Tailwind CSS
+
+**Databases:** PostgreSQL, MySQL, MongoDB, Redis
+
+**Data and BI:** BigQuery, Looker, Spotfire
+
+**Cloud and infrastructure:** AWS (S3, EC2, Lambda), Docker, Linux
+
+**CI/CD and tools:** GitHub Actions, GitLab CI/CD, Git, Postman, Swagger, Jira, Figma
+
+**Testing:** PHPUnit, Jest, JUnit, TDD, BDD
+
+**Practices:** Agile (Scrum, Kanban), SOLID, clean code
